@@ -1,3 +1,6 @@
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b760c569-126a-4358-957d-88b96ddc3acf" />
+
 # QUENNE Hydrogen Mobility Ecosystem (QHME)
 
 ⚡ Fleet-Optimized Fuel Cell Architecture for Smart Cities  
